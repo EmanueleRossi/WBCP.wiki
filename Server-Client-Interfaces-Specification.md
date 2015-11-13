@@ -35,3 +35,50 @@ The service expects to be called via POST, with a form cointaining the following
 
 The service returns a token, following the JWT standard [http://jwt.io/](http://jwt.io/)
 
+# Message Creation
+This is an autenticated service.
+
+Sample URL:
+    [http://127.0.0.1:8080/WBCP-1.0/rs/message/create](http://127.0.0.1:8080/WBCP-1.0/rs/message/create)
+
+    {
+        "user":{
+            "email":"sonia.composta@gmail.com"
+        },
+        "sender":{
+            "email":"sonia.composta@gmail.com"
+        },    
+        "recipient":{
+            "email":"emanuele.rossi@gmail.com"
+        },
+        "payload":"WBCP Secret Report! ;)"
+    }
+
+# Message Search (by instant)
+This is an autenticated service.
+
+Sample URL:
+    [http://127.0.0.1:8080/WBCP-1.0/rs/message/searchByInstant/2015-01-01/2015-12-31](http://127.0.0.1:8080/WBCP-1.0/rs/message/searchByInstant/2015-01-01/2015-12-31)
+
+Call get to URL.
+
+# Organization Creation
+This is an autenticated service.
+
+Sample URL:
+http://127.0.0.1:8080/WBCP-1.0/rs/organization/create
+
+    {
+        "name":"GPI S.p.A.",
+        "taxCode":"01944260221",
+        "mailDomain":"gpi.it"
+    }
+            
+# Organizations Search (full text)
+This is an autenticated service.
+
+Sample URL:
+http://127.0.0.1:8080/WBCP-1.0/rs/organization/fullTextSearch/{text}
+
+GET call to URL.
+
