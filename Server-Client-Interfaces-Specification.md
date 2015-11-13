@@ -16,6 +16,7 @@ Sample JSON Request:
 
 # User Search, by E-Mail
 This is an autenticated-only service.
+
 Sample URL:
    [http://127.0.0.1:8080/WBCP-1.0/rs/user/email/{email}](http://127.0.0.1:8080/WBCP-1.0/rs/user/email/{email})
 
