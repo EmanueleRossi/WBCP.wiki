@@ -62,6 +62,15 @@ Sample URL:
 
 Call get to URL.
 
+# Author Retrieval (by messageId)
+This is an autenticated service.
+
+Sample URL:
+    [http://127.0.0.1:8080/WBCP-1.0/rs/message/getAuthor/2}](http://127.0.0.1:8080/WBCP-1.0/rs/essage/getAuthor/2)
+
+Call get to URL.
+
+
 # Organization Creation
 This is an autenticated service.
 
@@ -81,4 +90,3 @@ Sample URL:
 http://127.0.0.1:8080/WBCP-1.0/rs/organization/fullTextSearch/{text}
 
 GET call to URL.
-
